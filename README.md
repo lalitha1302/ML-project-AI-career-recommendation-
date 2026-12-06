@@ -38,27 +38,27 @@ The purpose of this project is to demonstrate how machine-learning techniques ca
 
 **SOFTWARE REQUIREMENTS**
 
-Software / Technology	Purpose in the Project
+**Software / Technology	Purpose in the Project**
 
-Python	Application logic and model-training scripts
+Python -	Application logic and model-training scripts
 
-app.py	Main application entry point
+app.py -	Main application entry point
 
-train\_model.py	Dataset processing and model-training workflow
+train\_model.py -	Dataset processing and model-training workflow
 
-model.pkl	Saved trained model artifact
+model.pkl -	Saved trained model artifact
 
-career\_dataset.csv	Career-related dataset used for model development
+career\_dataset.csv -	Career-related dataset used for model development
 
-HTML	Structure of the user interface in templates/index.html
+HTML -	Structure of the user interface in templates/index.html
 
 CSS	Visual styling in static/style.css
 
-requirements.txt	List of Python package dependencies
+requirements.txt -	List of Python package dependencies
 
-Code editor	Writing and managing project files
+Code editor -	Writing and managing project files
 
-Web browser	Opening and testing the application interface
+Web browser -	Opening and testing the application interface
 
 
 
